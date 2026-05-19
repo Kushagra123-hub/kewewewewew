@@ -1,0 +1,6 @@
+{
+  "name": "KSB Crypt",
+  "description": "Hide and encrypt any file inside an image using professional-grade AES-256 and LSB steganography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
